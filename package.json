@@ -24,7 +24,7 @@
   "dependencies": {
     "@codemirror/lang-markdown": "^6.5.3",
     "@google/generative-ai": "^0.24.1",
-    "@uiw/react-codemirror": "^4.25.13",
+    "@uiw/react-codemirror": "^4.25.14",
     "lucide-react": "^1.85.0",
     "mermaid": "^12.4.1",
     "nanoid": "^6.0.2",
